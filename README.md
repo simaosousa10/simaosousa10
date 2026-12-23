@@ -143,12 +143,3 @@ Outside code, I played football, including time as team captain, which taught me
     </td>
   </tr>
 </table>
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=simaosousa10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=simaosousa10&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&custom_title=Most%20used%20languages" alt="Most used languages" />
-</p>
