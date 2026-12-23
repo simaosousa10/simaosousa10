@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sim%C3%A3o-sousa-550ab32b0/">
+  <a href="https://www.linkedin.com/in/simaosousa-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-Simão%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:simaosousa.dev@gmail.com">
